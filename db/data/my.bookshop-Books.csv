@@ -1,0 +1,6 @@
+ID,title,stock,category1,category2,publishedAt
+201,Wuthering Heights,12,T,T1,2026-03-15T00:00:00
+207,Jane Eyre,11,T,T2,2026-03-15T00:00:01
+251,The Raven,333,X,X1,2026-03-15T00:00:02
+252,Eleonora,555,X,X2,2026-03-15T00:00:03
+271,Catweazle,22,X,X2,2026-03-15T00:00:04
