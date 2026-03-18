@@ -34,6 +34,8 @@ annotate CatalogService.BooksAnalytics with @(
         }]
     },
 
+    Aggregation.CustomAggregate #stock      : 'Edm.Int32',
+
     Analytics.AggregatedProperty #totalStock: {
         $Type               : 'Analytics.AggregatedPropertyType',
         AggregatableProperty: stock,
@@ -73,10 +75,8 @@ annotate CatalogService.BooksAnalytics with @(
     },
     UI.PresentationVariant: {
         $Type         : 'UI.PresentationVariantType',
-        Visualizations: [
-            '@UI.Chart',
-            '@UI.LineItem'
-        ]
+        Total         : [stock],
+        Visualizations: ['@UI.Chart']
     }
 );
 
@@ -137,4 +137,6 @@ annotate CatalogService.BooksAnalytics with @(UI: {
             Value: publishedAt,
         },
     ],
-});
+}) {
+    stock  @Analytics.Measure  @Aggregation.default: #SUM
+};
