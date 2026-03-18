@@ -75,6 +75,10 @@ annotate CatalogService.BooksAnalytics with @(
     },
     UI.PresentationVariant: {
         $Type         : 'UI.PresentationVariantType',
+        GroupBy       : [
+            category1,
+            category2
+        ],
         Total         : [stock],
         Visualizations: ['@UI.Chart']
     }
